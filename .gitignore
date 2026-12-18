@@ -5,6 +5,7 @@ moments/
 references/
 scripts/make-assets.mjs
 scripts/make-video.mjs
+scripts/make-video-landscape.mjs
 scripts/make-moments.mjs
 .DS_Store
 *.log
