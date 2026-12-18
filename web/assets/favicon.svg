@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0a0f1e"/>
+  <path d="M15 11h21l-7.5 42H6.5z" fill="#e2402f"/>
+  <path d="M40 11h18l-7.5 42H28.5z" fill="#2c78f2"/>
+  <text x="31.5" y="39" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-style="italic" font-size="19" letter-spacing="0.5" fill="#ffffff">RA2</text>
+</svg>

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+shots/
+moments/
+references/
+scripts/make-assets.mjs
+scripts/make-video.mjs
+scripts/make-moments.mjs
+.DS_Store
+*.log
